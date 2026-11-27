@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="100%" height="100%">
+  <defs>
+    <linearGradient id="badgeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="goldRibbon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Star Seal -->
+  <circle cx="80" cy="80" r="74" fill="#064e3b" stroke="#34d399" stroke-width="3"/>
+  <circle cx="80" cy="80" r="66" fill="url(#badgeGrad)" stroke="#10b981" stroke-dasharray="4,3"/>
+
+  <!-- Ribbon Ribbon Bottoms -->
+  <polygon points="55,130 80,115 105,130 95,155 80,145 65,155" fill="url(#goldRibbon)"/>
+
+  <!-- Logo Center -->
+  <circle cx="80" cy="74" r="38" fill="#0f172a" stroke="#fbbf24" stroke-width="2"/>
+  <text x="80" y="66" font-family="sans-serif" font-size="9" font-weight="bold" fill="#34d399" text-anchor="middle">OTP TECH</text>
+  <text x="80" y="80" font-family="sans-serif" font-size="11" font-weight="800" fill="#fbbf24" text-anchor="middle">120 HRS</text>
+  <text x="80" y="93" font-family="sans-serif" font-size="7.5" fill="#94a3b8" text-anchor="middle">APSCHE</text>
+  <text x="80" y="104" font-family="sans-serif" font-size="6" fill="#a7f3d0" text-anchor="middle">VERIFIED</text>
+</svg>

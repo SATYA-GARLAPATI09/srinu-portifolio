@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sappa Srinivas Chakravarthi | Developer Studio Portfolio</title>
+  <meta name="description" content="Personal Developer Portfolio of Sappa Srinivas Chakravarthi (Srinu) - B.Tech CSE Student at BVC College of Engineering, Rajahmundry. Built during 120-hour Web Development Internship at OTP Technologies Pvt. Ltd., Eluru (APSCHE).">
+
+  <!-- Fonts (Inter + JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- ==================== FLOATING ISLAND NAVBAR ==================== -->
+  <div class="nav-wrapper">
+    <nav class="navbar-island">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-terminal-tag">&gt;_ srinu.dev</span>
+        <div class="brand-details">
+          <span class="brand-title">S. Srinivas</span>
+          <span class="brand-reg">246M5A0519 &bull; BVC CSE</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#terminal" class="nav-link">Terminal</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#certification" class="nav-link">Internship</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Right Controls -->
+      <div class="nav-right-actions">
+        <!-- Theme Switcher (Dark / Light) -->
+        <button type="button" class="btn-theme-toggle" id="btnThemeToggle" aria-label="Toggle Theme" title="Toggle Dark / Light Mode">
+          ☀️
+        </button>
+
+        <a href="#terminal" class="btn-terminal-modal">
+          <span>&gt;_</span> CLI
+        </a>
+
+        <!-- Mobile Drawer Toggle -->
+        <button class="nav-mobile-toggle" id="navMobileToggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <!-- ==================== HERO SECTION (Dev Studio) ==================== -->
+  <header class="hero-cyber" id="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <!-- Hero Details -->
+        <div class="hero-details">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>AVAILABLE FOR TECH ROLES &bull; B.TECH CSE</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Hey, I'm <br>
+            <span class="gradient-text">Sappa Srinivas Chakravarthi</span>
+          </h1>
+
+          <div class="hero-typewriter-wrap">
+            <span>&gt;</span>
+            <span id="typewriterText">Frontend Web Developer</span>
+            <span class="cursor-blink">_</span>
+          </div>
+
+          <p class="hero-description">
+            Undergraduate Computer Science &amp; Engineering student at <strong>BVC College of Engineering, Rajahmundry</strong>. Passionate about engineering high-performance web interfaces, clean responsive layouts, and interactive DOM architectures. Completed 120 hours of industry training with <strong>OTP Technologies Pvt. Ltd., Eluru</strong> under <strong>APSCHE</strong>.
+          </p>
+
+          <!-- Quick Stats Banner -->
+          <div class="hero-stats-row">
+            <div class="hero-stat">
+              <span class="hero-stat-num">120+</span>
+              <span class="hero-stat-label">Hours Internship</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">3+</span>
+              <span class="hero-stat-label">Web Projects</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">100%</span>
+              <span class="hero-stat-label">Responsive Grid</span>
+            </div>
+          </div>
+
+          <!-- Hero Actions -->
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn-cyber-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              Explore Projects
+            </a>
+            <a href="#terminal" class="btn-cyber-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
+              Open Interactive CLI
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual Profile Card with Custom Upload -->
+        <div class="hero-visual-card">
+          <div class="avatar-container">
+            <div class="avatar-frame">
+              <img id="srinuAvatarImg" src="images/profile.jpg" onerror="this.onerror=null; this.src='images/avatar-srinu.svg';" alt="Sappa Srinivas Chakravarthi">
+            </div>
+
+            <!-- Upload Photo Trigger Badge -->
+            <label for="srinuPhotoInput" class="avatar-camera-badge" title="Upload or change profile picture">
+              📷
+            </label>
+            <input type="file" id="srinuPhotoInput" accept="image/*" style="display:none;">
+          </div>
+
+          <!-- Photo Controls -->
+          <div class="avatar-action-bar">
+            <button type="button" class="btn-upload-pill" id="btnUploadSrinuPhoto">
+              <span>📷</span> Change Photo
+            </button>
+            <button type="button" class="btn-upload-pill btn-reset-pill" id="btnResetSrinuPhoto" style="display:none;" title="Revert to default avatar">
+              <span>🔄</span> Reset
+            </button>
+          </div>
+
+          <h3 class="profile-card-name">Sappa Srinivas Chakravarthi</h3>
+          <p class="profile-card-role">Frontend Web Developer &bull; CSE Student</p>
+
+          <div class="profile-meta-chips">
+            <div class="meta-chip">
+              <span>🆔</span>
+              <span><strong>Reg. No:</strong> 246M5A0519</span>
+            </div>
+            <div class="meta-chip">
+              <span>🏛️</span>
+              <span><strong>College:</strong> BVC College of Engg. (Palacharla)</span>
+            </div>
+            <div class="meta-chip">
+              <span>🏆</span>
+              <span><strong>Internship:</strong> OTP Technologies (APSCHE)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== INTERACTIVE TERMINAL WIDGET ==================== -->
+  <section class="terminal-section" id="terminal">
+    <div class="container">
+      <div class="dev-terminal">
+        <div class="terminal-header">
+          <div class="terminal-controls">
+            <span class="t-dot t-red"></span>
+            <span class="t-dot t-yellow"></span>
+            <span class="t-dot t-green"></span>
+          </div>
+
+          <span class="terminal-title">srinivas-chakravarthi@bvc-engg:~ (bash)</span>
+
+          <div class="terminal-tabs">
+            <button class="t-tab active" data-tab="terminal">terminal.sh</button>
+            <button class="t-tab" data-tab="about">about.json</button>
+            <button class="t-tab" data-tab="contact">contact.log</button>
+          </div>
+        </div>
+
+        <div class="terminal-body" id="terminalOutput">
+Welcome to Sappa Srinivas Chakravarthi's Interactive Developer Terminal!
+Type 'help' to view available commands, or click the quick command chips below.
+        </div>
+
+        <div class="terminal-input-row" style="padding: 10px 20px; background: #0b111e; border-top: 1px solid #1e293b;">
+          <span class="t-prompt">srinu@bvc:~$</span>
+          <input type="text" id="terminalInput" class="terminal-input" placeholder="Type a command (e.g. whoami, skills, projects, cert, help)..." autocomplete="off" spellcheck="false">
+        </div>
+
+        <!-- Quick Command Pills for Instant Review Demonstrations -->
+        <div class="terminal-quick-cmds">
+          <span class="quick-cmd-label">Quick Commands:</span>
+          <button type="button" class="btn-quick-cmd" data-cmd="whoami">whoami</button>
+          <button type="button" class="btn-quick-cmd" data-cmd="skills">skills</button>
+          <button type="button" class="btn-quick-cmd" data-cmd="projects">projects</button>
+          <button type="button" class="btn-quick-cmd" data-cmd="cert">cert</button>
+          <button type="button" class="btn-quick-cmd" data-cmd="contact">contact</button>
+          <button type="button" class="btn-quick-cmd" data-cmd="clear">clear</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT SECTION ==================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div style="margin-bottom: 2.5rem;">
+        <span class="section-tagline">&lt;about-me&gt;</span>
+        <h2 class="section-heading">Developer Journey &amp; Education</h2>
+        <p class="section-sub">Combining academic foundations in Computer Science with practical front-end engineering.</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+        <div style="background: var(--bg-card); border: 1px solid var(--border-card); border-radius: var(--radius-lg); padding: 2.25rem;">
+          <h3 style="font-size: 1.35rem; margin-bottom: 1rem; color: var(--accent-emerald);">Engineering Profile &amp; Objective</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem; line-height: 1.7;">
+            I am a dedicated Computer Science and Engineering student at <strong>BVC College of Engineering, Rajahmundry (Palacharla)</strong>. My focus centers on architecting clean, maintainable, and modern web applications that provide seamless user experiences.
+          </p>
+          <p style="color: var(--text-secondary); line-height: 1.7;">
+            Through the 120-hour Web Development short-term internship organized by <strong>OTP Technologies Pvt. Ltd., Eluru</strong> in collaboration with <strong>APSCHE</strong>, I gained extensive practical experience in client-server architecture, modern CSS layout paradigms, JavaScript event-driven logic, and cross-browser testing.
+          </p>
+        </div>
+
+        <div style="background: var(--bg-card); border: 1px solid var(--border-card); border-radius: var(--radius-lg); padding: 2.25rem;">
+          <h3 style="font-size: 1.35rem; margin-bottom: 1rem; color: var(--accent-cyan);">Academic &amp; Training Milestones</h3>
+          
+          <div style="display: flex; flex-direction: column; gap: 1.25rem; margin-top: 1.5rem;">
+            <div style="display: flex; gap: 1rem;">
+              <div style="width: 12px; height: 12px; border-radius: 50%; background: var(--accent-emerald); margin-top: 6px; flex-shrink: 0; box-shadow: 0 0 8px var(--accent-emerald);"></div>
+              <div>
+                <h4 style="font-size: 1rem;">B.Tech in Computer Science and Engineering</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">BVC College of Engineering, Rajahmundry &bull; 2023 - 2027</p>
+                <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-emerald); font-weight: 700;">Reg. No: 246M5A0519</p>
+              </div>
+            </div>
+
+            <div style="display: flex; gap: 1rem;">
+              <div style="width: 12px; height: 12px; border-radius: 50%; background: var(--accent-cyan); margin-top: 6px; flex-shrink: 0; box-shadow: 0 0 8px var(--accent-cyan);"></div>
+              <div>
+                <h4 style="font-size: 1rem;">120-Hour Web Development Internship</h4>
+                <p style="font-size: 0.85rem; color: var(--text-muted);">OTP Technologies Pvt. Ltd., Eluru (in collaboration with APSCHE)</p>
+                <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-cyan); font-weight: 700;">Period: 20/05/2026 to 03/07/2026 &bull; Cert: 15050</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS SECTION ==================== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div style="margin-bottom: 2rem;">
+        <span class="section-tagline">&lt;technical-stack&gt;</span>
+        <h2 class="section-heading">Skills &amp; Capabilities Matrix</h2>
+        <p class="section-sub">Categorized technical proficiencies verified through hands-on laboratory exercises and project implementation.</p>
+      </div>
+
+      <!-- Skill Filter Pills -->
+      <div class="skills-filter-nav">
+        <button class="btn-filter-pill active" data-filter="all">All Skills</button>
+        <button class="btn-filter-pill" data-filter="core">Core Web</button>
+        <button class="btn-filter-pill" data-filter="styling">Styling &amp; UI</button>
+        <button class="btn-filter-pill" data-filter="tools">Tools &amp; Environment</button>
+      </div>
+
+      <!-- Skill Matrix Grid -->
+      <div class="skills-matrix-grid">
+        <!-- Skill 1 -->
+        <div class="skill-matrix-card" data-category="core">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">🌐</span>
+            <span class="skill-level-badge">95%</span>
+          </div>
+          <h4 class="skill-card-title">HTML5 Semantics</h4>
+          <p class="skill-card-desc">Accessible landmarks, forms, metadata, and modern structural web elements.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 95%;"></div></div>
+        </div>
+
+        <!-- Skill 2 -->
+        <div class="skill-matrix-card" data-category="styling">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">🎨</span>
+            <span class="skill-level-badge">92%</span>
+          </div>
+          <h4 class="skill-card-title">CSS3 &amp; CSS Grid</h4>
+          <p class="skill-card-desc">Two-dimensional page architectures, custom properties, and animations.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 92%;"></div></div>
+        </div>
+
+        <!-- Skill 3 -->
+        <div class="skill-matrix-card" data-category="core">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">⚡</span>
+            <span class="skill-level-badge">88%</span>
+          </div>
+          <h4 class="skill-card-title">JavaScript (ES6+)</h4>
+          <p class="skill-card-desc">DOM manipulation, regex validation, event flow, and asynchronous callbacks.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 88%;"></div></div>
+        </div>
+
+        <!-- Skill 4 -->
+        <div class="skill-matrix-card" data-category="styling">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">📱</span>
+            <span class="skill-level-badge">94%</span>
+          </div>
+          <h4 class="skill-card-title">Responsive Design</h4>
+          <p class="skill-card-desc">Mobile-first layouts, adaptive media queries, and fluid viewport typography.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 94%;"></div></div>
+        </div>
+
+        <!-- Skill 5 -->
+        <div class="skill-matrix-card" data-category="styling">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">📐</span>
+            <span class="skill-level-badge">90%</span>
+          </div>
+          <h4 class="skill-card-title">CSS Flexbox</h4>
+          <p class="skill-card-desc">One-dimensional component alignment, island navbars, and card arrangements.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 90%;"></div></div>
+        </div>
+
+        <!-- Skill 6 -->
+        <div class="skill-matrix-card" data-category="tools">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">🛠️</span>
+            <span class="skill-level-badge">92%</span>
+          </div>
+          <h4 class="skill-card-title">Chrome DevTools</h4>
+          <p class="skill-card-desc">Console diagnostics, live DOM inspection, network profiling, and mobile emulation.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 92%;"></div></div>
+        </div>
+
+        <!-- Skill 7 -->
+        <div class="skill-matrix-card" data-category="tools">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">📦</span>
+            <span class="skill-level-badge">85%</span>
+          </div>
+          <h4 class="skill-card-title">Git &amp; GitHub</h4>
+          <p class="skill-card-desc">Source control, repository branching, staging, and remote deployment pipelines.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 85%;"></div></div>
+        </div>
+
+        <!-- Skill 8 -->
+        <div class="skill-matrix-card" data-category="core">
+          <div class="skill-card-top">
+            <span class="skill-card-icon">🔒</span>
+            <span class="skill-level-badge">86%</span>
+          </div>
+          <h4 class="skill-card-title">Form Validation</h4>
+          <p class="skill-card-desc">Client-side sanitization, regex email matching, and accessible visual error states.</p>
+          <div class="skill-meter-track"><div class="skill-meter-fill" style="width: 86%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS SECTION ==================== -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div style="margin-bottom: 2.5rem;">
+        <span class="section-tagline">&lt;featured-works&gt;</span>
+        <h2 class="section-heading">Featured Projects &amp; Web Apps</h2>
+        <p class="section-sub">Production-grade applications created during internship training and engineering practice.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="cyber-project-card">
+          <div class="project-media-wrap">
+            <img src="images/project-portfolio.svg" alt="Developer Studio Portfolio">
+            <span class="project-type-pill">Featured Project</span>
+          </div>
+          <div class="project-info-body">
+            <h3 class="project-card-heading">Developer Studio Portfolio</h3>
+            <p class="project-summary-text">
+              A high-tech personal developer portfolio featuring an interactive simulated bash terminal widget, Dark/Light theme switching, customizable photo persistence, and client validation.
+            </p>
+            <div class="project-tech-pills">
+              <span class="tech-tag-chip">HTML5</span>
+              <span class="tech-tag-chip">CSS3 Grid</span>
+              <span class="tech-tag-chip">JavaScript CLI</span>
+              <span class="tech-tag-chip">Dark Mode</span>
+            </div>
+            <div class="project-action-links">
+              <a href="#hero" class="project-link-cta">View Live Demo &rarr;</a>
+              <span style="font-size: 0.75rem; color: var(--accent-emerald); font-family: var(--font-mono);">Active</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="cyber-project-card">
+          <div class="project-media-wrap">
+            <img src="images/project-ecommerce.svg" alt="Campus Cart Student Marketplace">
+            <span class="project-type-pill">E-Commerce</span>
+          </div>
+          <div class="project-info-body">
+            <h3 class="project-card-heading">Campus Cart Marketplace</h3>
+            <p class="project-summary-text">
+              An engineering student e-commerce storefront for academic materials and hardware tools. Features real-time cart tally calculations, category filters, and responsive product cards.
+            </p>
+            <div class="project-tech-pills">
+              <span class="tech-tag-chip">HTML5</span>
+              <span class="tech-tag-chip">Flexbox</span>
+              <span class="tech-tag-chip">JavaScript</span>
+              <span class="tech-tag-chip">State</span>
+            </div>
+            <div class="project-action-links">
+              <a href="#projects" class="project-link-cta">Explore Architecture &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="cyber-project-card">
+          <div class="project-media-wrap">
+            <img src="images/project-taskmaster.svg" alt="TaskMaster Sprint Kanban">
+            <span class="project-type-pill">Productivity</span>
+          </div>
+          <div class="project-info-body">
+            <h3 class="project-card-heading">TaskMaster Sprint Kanban</h3>
+            <p class="project-summary-text">
+              A responsive sprint management board with three-stage task workflow tracking (To Do, In Progress, Done). Built using vanilla DOM manipulation and state management.
+            </p>
+            <div class="project-tech-pills">
+              <span class="tech-tag-chip">CSS Grid</span>
+              <span class="tech-tag-chip">DOM Events</span>
+              <span class="tech-tag-chip">Local State</span>
+            </div>
+            <div class="project-action-links">
+              <a href="#projects" class="project-link-cta">Explore Architecture &rarr;</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CERTIFICATION & INTERNSHIP SHOWCASE ==================== -->
+  <section class="section" id="certification">
+    <div class="container">
+      <div style="margin-bottom: 2.5rem;">
+        <span class="section-tagline">&lt;verified-credentials&gt;</span>
+        <h2 class="section-heading">Internship &amp; Academic Certification</h2>
+        <p class="section-sub">Verified credentials awarded by OTP Technologies Pvt. Ltd., Eluru in collaboration with APSCHE.</p>
+      </div>
+
+      <div class="cert-card-grid">
+        <div class="cert-visual-side">
+          <img src="images/cert-badge.svg" alt="Verified Certificate Seal" class="cert-seal-img">
+          <h4 style="font-size: 1.1rem; color: var(--accent-emerald); font-weight: 800;">120 Hours Completed</h4>
+          <p style="font-size: 0.85rem; color: var(--text-muted); font-family: var(--font-mono);">Certificate Sr. No: 15050</p>
+        </div>
+
+        <div class="cert-cred-details">
+          <div>
+            <span class="cert-header-tag">APSCHE &bull; GOVERNMENT OF ANDHRA PRADESH COLLABORATION</span>
+            <h3 class="cert-main-title">Certificate of Completion - Web Development</h3>
+            <p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">
+              This certifies that <strong>Sappa Srinivas Chakravarthi (Reg. No: 246M5A0519)</strong>, 4th Year B.Tech CSE student of BVC College of Engineering, has successfully completed the mandatory 120-hour short-term internship in Web Development.
+            </p>
+          </div>
+
+          <table class="cert-info-table">
+            <tr>
+              <td>Training Organization</td>
+              <td>OTP Technologies Pvt. Ltd., Eluru</td>
+            </tr>
+            <tr>
+              <td>Internship Duration</td>
+              <td>120 Hours (20/05/2026 to 03/07/2026)</td>
+            </tr>
+            <tr>
+              <td>Internship Coordinator</td>
+              <td>Mrs. D. Vijaya Lakshmi, Assistant Professor (CSE)</td>
+            </tr>
+            <tr>
+              <td>Head of Department</td>
+              <td>Mr. R. N. Vishnu Murthy, Associate Professor &amp; HOD</td>
+            </tr>
+            <tr>
+              <td>Institutional Affiliation</td>
+              <td>BVC College of Engineering (Affiliated to JNTUK Kakinada)</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div style="margin-bottom: 2.5rem;">
+        <span class="section-tagline">&lt;get-in-touch&gt;</span>
+        <h2 class="section-heading">Contact &amp; Review Communication</h2>
+        <p class="section-sub">Connect for internship review feedback, technical inquiries, or engineering opportunities.</p>
+      </div>
+
+      <div class="contact-console-grid">
+        <!-- Direct Channels Card -->
+        <div class="contact-direct-card">
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.5rem; color: var(--accent-emerald);">Direct Channels</h3>
+          <p style="color: var(--text-secondary); font-size: 0.92rem; line-height: 1.6;">
+            Feel free to reach out directly regarding project evaluation, coding discussions, or academic collaborations.
+          </p>
+
+          <div class="contact-method-items">
+            <div class="contact-method-item">
+              <div class="contact-icon-bubble">👤</div>
+              <div>
+                <span class="contact-method-label">Full Name</span>
+                <p class="contact-method-val">Sappa Srinivas Chakravarthi (Srinu)</p>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-bubble">🆔</div>
+              <div>
+                <span class="contact-method-label">Registration Number</span>
+                <p class="contact-method-val">246M5A0519</p>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-bubble">✉️</div>
+              <div>
+                <span class="contact-method-label">Email Address</span>
+                <p class="contact-method-val">srinivas.sappa@bvc.edu.in</p>
+              </div>
+            </div>
+
+            <div class="contact-method-item">
+              <div class="contact-icon-bubble">📍</div>
+              <div>
+                <span class="contact-method-label">Campus Location</span>
+                <p class="contact-method-val">BVC College of Engineering, Rajahmundry (Palacharla)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Form Console -->
+        <div class="contact-form-console">
+          <h3 style="font-size: 1.35rem; margin-bottom: 0.35rem;">Send a Message</h3>
+          <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 1.5rem;">
+            Test client-side validation logic below. Built with JavaScript regular expressions and real-time input event listeners.
+          </p>
+
+          <form id="srinuContactForm" novalidate>
+            <div class="form-field-group">
+              <label for="srinuName" class="form-label">Your Name <span class="req-star">*</span></label>
+              <input type="text" id="srinuName" class="form-input-text" placeholder="e.g. S. Srinivas" required>
+              <span class="field-error-msg"></span>
+            </div>
+
+            <div class="form-field-group">
+              <label for="srinuEmail" class="form-label">Email Address <span class="req-star">*</span></label>
+              <input type="email" id="srinuEmail" class="form-input-text" placeholder="srinivas@example.com" required>
+              <span class="field-error-msg"></span>
+            </div>
+
+            <div class="form-field-group">
+              <label for="srinuSubject" class="form-label">Subject <span class="req-star">*</span></label>
+              <input type="text" id="srinuSubject" class="form-input-text" placeholder="Internship Review / Project Feedback" required>
+              <span class="field-error-msg"></span>
+            </div>
+
+            <div class="form-field-group">
+              <div style="display: flex; justify-content: space-between;">
+                <label for="srinuMsg" class="form-label">Message <span class="req-star">*</span></label>
+                <span class="char-counter-text" id="charCountDisplay">0/300 characters</span>
+              </div>
+              <textarea id="srinuMsg" class="form-input-text" maxlength="300" placeholder="Type your message here (min. 10 characters)..." required></textarea>
+              <span class="field-error-msg"></span>
+            </div>
+
+            <!-- Dynamic Alert Banner -->
+            <div class="live-alert-banner" id="liveAlertBanner">
+              <span id="alertText">Validation message will appear here.</span>
+            </div>
+
+            <div class="form-action-buttons">
+              <button type="submit" class="btn-cyber-primary" id="btnSubmitSrinuForm">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                Send Message
+              </button>
+
+              <!-- Helper Buttons for Review Screenshots -->
+              <button type="button" class="btn-form-secondary" id="btnSimulateError" title="Simulate Form Validation Error">
+                ⚠️ Test Validation Message
+              </button>
+              <button type="button" class="btn-form-secondary" id="btnSimulateSuccess" title="Simulate Form Success State">
+                ✅ Test Success Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer-cyber">
+    <div class="container">
+      <div class="footer-content-row">
+        <div>
+          <span style="font-family: var(--font-mono); font-weight: 800; color: var(--accent-emerald); font-size: 1.1rem;">&gt;_ srinivas.dev</span>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;">Sappa Srinivas Chakravarthi &bull; Reg: 246M5A0519 &bull; BVC College of Engineering</p>
+        </div>
+
+        <ul class="footer-nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#terminal">Terminal</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#certification">Certification</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div style="border-top: 1px solid var(--border-card); margin-top: 20px; padding-top: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 0.8rem;">
+        <p>&copy; 2026 Sappa Srinivas Chakravarthi. All Rights Reserved. Department of CSE, BVC College of Engineering.</p>
+        <span style="color: var(--accent-cyan); font-family: var(--font-mono);">Web Development Internship Project (APSCHE &bull; OTP Technologies)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript Engine -->
+  <script src="js/script.js"></script>
+</body>
+</html>
